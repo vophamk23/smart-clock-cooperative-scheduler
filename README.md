@@ -18,7 +18,7 @@
 [![Build: PlatformIO](https://img.shields.io/badge/Build-PlatformIO-E36B26.svg?style=for-the-badge&logo=platformio&logoColor=white)](https://platformio.org/)
 <br/>
 
-![Smart Clock System](Report/Smart%20Time%20Clock.jpg)
+![Smart Clock System](https://github.com/vophamk23/ESP32_Smart-Time-Clock-LCD-Embedded-Web-Server/blob/report/Smart%20Time%20Clock.jpg?raw=true)
 <br/>
 
 </div>
